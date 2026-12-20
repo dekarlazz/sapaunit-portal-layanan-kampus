@@ -1,0 +1,9 @@
+PANDUAN CONTOH — SAPAUNIT
+
+Kelengkapan Berkas Beasiswa
+1. Formulir pengajuan
+2. Transkrip terakhir
+3. Kartu tanda mahasiswa
+4. Dokumen pendukung prestasi
+
+Catatan: Dokumen ini adalah contoh fiktif untuk proyek demo SapaUnit.

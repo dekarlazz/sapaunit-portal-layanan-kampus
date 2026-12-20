@@ -1,0 +1,9 @@
+PANDUAN CONTOH — SAPAUNIT
+
+Keamanan Akun Mahasiswa
+1. Gunakan kata sandi yang berbeda untuk setiap layanan.
+2. Aktifkan verifikasi dua langkah bila tersedia.
+3. Jangan membagikan kode verifikasi kepada siapa pun.
+4. Keluar dari akun setelah memakai komputer bersama.
+
+Catatan: Dokumen ini adalah contoh fiktif untuk proyek demo SapaUnit.
